@@ -1,0 +1,14 @@
+D:\C#\Practice\VetovTest\Test2\bin\Debug\net10.0\Test2.exe
+D:\C#\Practice\VetovTest\Test2\bin\Debug\net10.0\Test2.deps.json
+D:\C#\Practice\VetovTest\Test2\bin\Debug\net10.0\Test2.runtimeconfig.json
+D:\C#\Practice\VetovTest\Test2\bin\Debug\net10.0\Test2.dll
+D:\C#\Practice\VetovTest\Test2\bin\Debug\net10.0\Test2.pdb
+D:\C#\Practice\VetovTest\Test2\obj\Debug\net10.0\Test2.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\Practice\VetovTest\Test2\obj\Debug\net10.0\Test2.AssemblyInfoInputs.cache
+D:\C#\Practice\VetovTest\Test2\obj\Debug\net10.0\Test2.AssemblyInfo.cs
+D:\C#\Practice\VetovTest\Test2\obj\Debug\net10.0\Test2.csproj.CoreCompileInputs.cache
+D:\C#\Practice\VetovTest\Test2\obj\Debug\net10.0\Test2.dll
+D:\C#\Practice\VetovTest\Test2\obj\Debug\net10.0\refint\Test2.dll
+D:\C#\Practice\VetovTest\Test2\obj\Debug\net10.0\Test2.pdb
+D:\C#\Practice\VetovTest\Test2\obj\Debug\net10.0\Test2.genruntimeconfig.cache
+D:\C#\Practice\VetovTest\Test2\obj\Debug\net10.0\ref\Test2.dll
